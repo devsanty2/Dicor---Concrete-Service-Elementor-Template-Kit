@@ -1,0 +1,1069 @@
+{
+    "manifest_version": "1.0.23",
+    "title": "Dicor - Concrete Service",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/dicor.tokotema.xyz",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "404",
+            "screenshot": "screenshots\/404.png",
+            "source": "templates\/404.json",
+            "preview_url": "https:\/\/dicor.tokotema.xyz\/template-kit\/404\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-404",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact us",
+            "screenshot": "screenshots\/contact-us.png",
+            "source": "templates\/contact-us.json",
+            "preview_url": "https:\/\/dicor.tokotema.xyz\/template-kit\/contact-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Help Center",
+            "screenshot": "screenshots\/help-center.png",
+            "source": "templates\/help-center.json",
+            "preview_url": "https:\/\/dicor.tokotema.xyz\/template-kit\/help-center\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Project Details",
+            "screenshot": "screenshots\/project-details.png",
+            "source": "templates\/project-details.json",
+            "preview_url": "https:\/\/dicor.tokotema.xyz\/template-kit\/project-details\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "footer",
+            "screenshot": "screenshots\/footer.png",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/dicor.tokotema.xyz\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "header",
+            "screenshot": "screenshots\/header.png",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/dicor.tokotema.xyz\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Projects",
+            "screenshot": "screenshots\/projects.png",
+            "source": "templates\/projects.json",
+            "preview_url": "https:\/\/dicor.tokotema.xyz\/template-kit\/projects\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Service Details",
+            "screenshot": "screenshots\/service-details.png",
+            "source": "templates\/service-details.json",
+            "preview_url": "https:\/\/dicor.tokotema.xyz\/template-kit\/service-details\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.png",
+            "source": "templates\/services.json",
+            "preview_url": "https:\/\/dicor.tokotema.xyz\/template-kit\/services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About Us",
+            "screenshot": "screenshots\/about-us.png",
+            "source": "templates\/about-us.json",
+            "preview_url": "https:\/\/dicor.tokotema.xyz\/template-kit\/about-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.png",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/dicor.tokotema.xyz\/template-kit\/home\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Elementor",
+            "version": "3.27.6",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "Ultimate Addons for Elementor Lite",
+            "version": "2.2.0",
+            "file": "header-footer-elementor\/header-footer-elementor.php",
+            "author": "Brainstorm Force"
+        },
+        {
+            "name": "The Plus Addons for Elementor",
+            "version": "6.2.2",
+            "file": "the-plus-addons-for-elementor-page-builder\/theplus_elementor_addon.php",
+            "author": "POSIMYTH"
+        }
+    ],
+    "images": [
+        {
+            "filename": "image-1.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-1-800x465.jpg",
+            "templates": [
+                {
+                    "source": "templates\/404.json",
+                    "name": "404"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 185549,
+            "dimensions": [
+                2000,
+                1162
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "Ellipse-1.png",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/Ellipse-1-800x695.png",
+            "templates": [
+                {
+                    "source": "templates\/404.json",
+                    "name": "404"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 231191,
+            "dimensions": [
+                963,
+                837
+            ],
+            "image_source": "self_created",
+            "image_urls": "tokotema.com"
+        },
+        {
+            "filename": "image-29.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-29.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact us"
+                },
+                {
+                    "source": "templates\/help-center.json",
+                    "name": "Help Center"
+                }
+            ],
+            "filesize": 146475,
+            "dimensions": [
+                480,
+                521
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "Shape.png",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/Shape.png",
+            "templates": [
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact us"
+                },
+                {
+                    "source": "templates\/help-center.json",
+                    "name": "Help Center"
+                },
+                {
+                    "source": "templates\/project-details.json",
+                    "name": "Project Details"
+                },
+                {
+                    "source": "templates\/projects.json",
+                    "name": "Projects"
+                },
+                {
+                    "source": "templates\/service-details.json",
+                    "name": "Service Details"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 911,
+            "dimensions": [
+                141,
+                141
+            ],
+            "image_source": "self_created",
+            "image_urls": "tokotema.com"
+        },
+        {
+            "filename": "image-4.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-4-800x350.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact us"
+                },
+                {
+                    "source": "templates\/projects.json",
+                    "name": "Projects"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 176505,
+            "dimensions": [
+                2000,
+                875
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-28.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-28.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact us"
+                },
+                {
+                    "source": "templates\/help-center.json",
+                    "name": "Help Center"
+                }
+            ],
+            "filesize": 136420,
+            "dimensions": [
+                480,
+                463
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-9.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-9.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact us"
+                },
+                {
+                    "source": "templates\/help-center.json",
+                    "name": "Help Center"
+                },
+                {
+                    "source": "templates\/service-details.json",
+                    "name": "Service Details"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 4182,
+            "dimensions": [
+                46,
+                46
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-9-1.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-9-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact us"
+                },
+                {
+                    "source": "templates\/help-center.json",
+                    "name": "Help Center"
+                },
+                {
+                    "source": "templates\/service-details.json",
+                    "name": "Service Details"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 4129,
+            "dimensions": [
+                46,
+                46
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-9-2.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-9-2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact us"
+                },
+                {
+                    "source": "templates\/help-center.json",
+                    "name": "Help Center"
+                },
+                {
+                    "source": "templates\/service-details.json",
+                    "name": "Service Details"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 4175,
+            "dimensions": [
+                46,
+                46
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-5.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-5.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 113914,
+            "dimensions": [
+                340,
+                460
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "Shape-1.png",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/Shape-1.png",
+            "templates": [
+                {
+                    "source": "templates\/project-details.json",
+                    "name": "Project Details"
+                },
+                {
+                    "source": "templates\/service-details.json",
+                    "name": "Service Details"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 673,
+            "dimensions": [
+                100,
+                100
+            ],
+            "image_source": "self_created",
+            "image_urls": "tokotema.com"
+        },
+        {
+            "filename": "image-6.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-6.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 110363,
+            "dimensions": [
+                340,
+                460
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-12.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-12-800x833.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 178077,
+            "dimensions": [
+                2000,
+                2083
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "Shape-gray.png",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/Shape-gray.png",
+            "templates": [
+                {
+                    "source": "templates\/projects.json",
+                    "name": "Projects"
+                },
+                {
+                    "source": "templates\/service-details.json",
+                    "name": "Service Details"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 910,
+            "dimensions": [
+                141,
+                141
+            ],
+            "image_source": "self_created",
+            "image_urls": "tokotema.com"
+        },
+        {
+            "filename": "image-9-4.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-9-4.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 5312,
+            "dimensions": [
+                80,
+                80
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-9-3.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-9-3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 5553,
+            "dimensions": [
+                80,
+                80
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-11.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-11-800x772.jpg",
+            "templates": [
+                {
+                    "source": "templates\/projects.json",
+                    "name": "Projects"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 195573,
+            "dimensions": [
+                2000,
+                1929
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-22.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-22-800x432.jpg",
+            "templates": [
+                {
+                    "source": "templates\/project-details.json",
+                    "name": "Project Details"
+                },
+                {
+                    "source": "templates\/projects.json",
+                    "name": "Projects"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 190020,
+            "dimensions": [
+                2000,
+                1081
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-27.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-27.jpg",
+            "templates": [
+                {
+                    "source": "templates\/project-details.json",
+                    "name": "Project Details"
+                }
+            ],
+            "filesize": 81527,
+            "dimensions": [
+                410,
+                300
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-23.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-23-800x432.jpg",
+            "templates": [
+                {
+                    "source": "templates\/project-details.json",
+                    "name": "Project Details"
+                },
+                {
+                    "source": "templates\/projects.json",
+                    "name": "Projects"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 143320,
+            "dimensions": [
+                2000,
+                1081
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-25.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-25-800x432.jpg",
+            "templates": [
+                {
+                    "source": "templates\/project-details.json",
+                    "name": "Project Details"
+                },
+                {
+                    "source": "templates\/projects.json",
+                    "name": "Projects"
+                }
+            ],
+            "filesize": 160494,
+            "dimensions": [
+                2000,
+                1081
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "Dicor.png",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/Dicor.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "footer"
+                },
+                {
+                    "source": "templates\/header.json",
+                    "name": "header"
+                }
+            ],
+            "filesize": 2024,
+            "dimensions": [
+                163,
+                40
+            ],
+            "image_source": "self_created",
+            "image_urls": "tokotema.com"
+        },
+        {
+            "filename": "image-26.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-26-800x432.jpg",
+            "templates": [
+                {
+                    "source": "templates\/projects.json",
+                    "name": "Projects"
+                }
+            ],
+            "filesize": 204504,
+            "dimensions": [
+                2000,
+                1081
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-8-1.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-8-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/service-details.json",
+                    "name": "Service Details"
+                }
+            ],
+            "filesize": 76505,
+            "dimensions": [
+                480,
+                433
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-8.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-8-800x978.jpg",
+            "templates": [
+                {
+                    "source": "templates\/service-details.json",
+                    "name": "Service Details"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 198977,
+            "dimensions": [
+                2000,
+                2444
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-92.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-92.jpg",
+            "templates": [
+                {
+                    "source": "templates\/service-details.json",
+                    "name": "Service Details"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 136725,
+            "dimensions": [
+                360,
+                440
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-10.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-10.jpg",
+            "templates": [
+                {
+                    "source": "templates\/service-details.json",
+                    "name": "Service Details"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 125701,
+            "dimensions": [
+                360,
+                440
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-24.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-24-800x772.jpg",
+            "templates": [
+                {
+                    "source": "templates\/service-details.json",
+                    "name": "Service Details"
+                }
+            ],
+            "filesize": 201476,
+            "dimensions": [
+                2000,
+                1929
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-19.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-19.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 129978,
+            "dimensions": [
+                360,
+                440
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-20.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-20.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 119357,
+            "dimensions": [
+                360,
+                440
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-21.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-21.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 116909,
+            "dimensions": [
+                360,
+                440
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-7.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-7-800x772.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 187465,
+            "dimensions": [
+                2000,
+                1929
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-13.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-13-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 118663,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-14.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-14-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 168497,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-15.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-15-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 192021,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-16.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-16-800x772.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 200570,
+            "dimensions": [
+                2000,
+                1929
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-16-1.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-16-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 99329,
+            "dimensions": [
+                360,
+                440
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-18.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-18-800x978.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 160924,
+            "dimensions": [
+                2000,
+                2444
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-17.jpg",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-17-800x978.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 198953,
+            "dimensions": [
+                2000,
+                2444
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        },
+        {
+            "filename": "image-3.png",
+            "thumbnail_url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-3.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 29275,
+            "dimensions": [
+                160,
+                164
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/4D5YLVGBKU"
+        }
+    ]
+}

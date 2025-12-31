@@ -1,0 +1,1246 @@
+{
+    "version": "0.4",
+    "title": "Contact us",
+    "type": "page",
+    "metadata": {
+        "template_type": "single-page",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "elementor_header_footer"
+    },
+    "content": [
+        {
+            "id": "2c89174f",
+            "settings": {
+                "flex_direction": "row",
+                "background_background": "classic",
+                "padding": {
+                    "unit": "px",
+                    "top": "120",
+                    "right": "0",
+                    "bottom": "120",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_color": "globals\/colors?id=2f36d61"
+                },
+                "flex_direction_mobile": "column",
+                "flex_justify_content": "space-between",
+                "flex_align_items": "center",
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "40",
+                    "right": "40",
+                    "bottom": "40",
+                    "left": "40",
+                    "isLinked": true
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "40",
+                    "right": "20",
+                    "bottom": "40",
+                    "left": "20",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "35056d9a",
+                    "settings": {
+                        "title": "Contact us",
+                        "sub_title": "Faucibus ut accumsan venenatis ultricies elementum amet ut quis eu. Adipiscing pretium lorem libero id viverra ultrices.",
+                        "title_s": "",
+                        "sub_title_align": "left",
+                        "__globals__": {
+                            "title_typography_typography": "globals\/typography?id=899756b",
+                            "title_solid_color": "globals\/colors?id=7d9e3ae",
+                            "sub_title_typography_typography": "globals\/typography?id=73bd787",
+                            "sub_title_solid_color": "globals\/colors?id=8115f97"
+                        },
+                        "sub_title_align_mobile": "center",
+                        "_element_width": "initial",
+                        "_element_width_mobile": "inherit",
+                        "_element_custom_width": {
+                            "unit": "%",
+                            "size": 45,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "tp-heading-title",
+                    "elType": "widget"
+                },
+                {
+                    "id": "5d52e2ed",
+                    "settings": {
+                        "home_icon": {
+                            "value": "",
+                            "library": ""
+                        },
+                        "separator_text": "\/",
+                        "home_text": "Home",
+                        "search_text": "Search results for:",
+                        "error_text": "Error 404: Page not found",
+                        "__globals__": {
+                            "breadcrumbs_typography_typography": "globals\/typography?id=b226621",
+                            "breadcrumbs_color": "globals\/colors?id=7d9e3ae",
+                            "separator_color": "globals\/colors?id=8115f97",
+                            "breadcrumbs_color_hover": "globals\/colors?id=accent",
+                            "current_item_color": "globals\/colors?id=accent",
+                            "current_item_typography_typography": "globals\/typography?id=b226621"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "hfe-breadcrumbs-widget",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "60999812",
+            "settings": {
+                "flex_direction": "row",
+                "flex_direction_tablet": "column",
+                "flex_justify_content": "space-between",
+                "flex_gap": {
+                    "column": "50",
+                    "row": "50",
+                    "isLinked": true,
+                    "unit": "px",
+                    "size": 50
+                },
+                "background_background": "classic",
+                "padding": {
+                    "unit": "px",
+                    "top": "100",
+                    "right": "0",
+                    "bottom": "100",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "40",
+                    "right": "40",
+                    "bottom": "40",
+                    "left": "40",
+                    "isLinked": true
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "40",
+                    "right": "20",
+                    "bottom": "40",
+                    "left": "20",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_color": "globals\/colors?id=3888897"
+                }
+            },
+            "elements": [
+                {
+                    "id": "334c0c0d",
+                    "settings": {
+                        "content_width": "full",
+                        "width": {
+                            "unit": "%",
+                            "size": 42.1,
+                            "sizes": []
+                        },
+                        "width_tablet": {
+                            "unit": "%",
+                            "size": 100,
+                            "sizes": []
+                        },
+                        "width_mobile": {
+                            "unit": "%",
+                            "size": "",
+                            "sizes": []
+                        },
+                        "flex_gap": {
+                            "column": "30",
+                            "row": "30",
+                            "isLinked": true,
+                            "unit": "px",
+                            "size": 30
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "animation": "fadeInLeft",
+                        "animation_tablet": "fadeInUp"
+                    },
+                    "elements": [
+                        {
+                            "id": "988e3e5",
+                            "settings": {
+                                "image": {
+                                    "url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-29.jpg",
+                                    "id": 231,
+                                    "size": "",
+                                    "alt": "",
+                                    "source": "library"
+                                },
+                                "width": {
+                                    "unit": "%",
+                                    "size": 100,
+                                    "sizes": []
+                                },
+                                "_element_width": "inherit"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "image",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "78a18e9d",
+                            "settings": {
+                                "image": {
+                                    "url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/Shape.png",
+                                    "id": 76,
+                                    "size": "",
+                                    "alt": "",
+                                    "source": "library"
+                                },
+                                "_position": "absolute",
+                                "_transform_flipX_effect": "transform"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "image",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "4e4016d0",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "column": "0",
+                                    "row": "0",
+                                    "isLinked": true,
+                                    "unit": "px",
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "29b72a14",
+                                    "settings": {
+                                        "selected_icon": {
+                                            "value": "fas fa-phone-alt",
+                                            "library": "fa-solid"
+                                        },
+                                        "view": "stacked",
+                                        "shape": "square",
+                                        "title_text": "Call Us",
+                                        "description_text": "+123 456 7890",
+                                        "position": "left",
+                                        "position_tablet": "top",
+                                        "content_vertical_alignment": "middle",
+                                        "icon_space": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        },
+                                        "title_bottom_space": {
+                                            "unit": "px",
+                                            "size": 0,
+                                            "sizes": []
+                                        },
+                                        "icon_size": {
+                                            "unit": "px",
+                                            "size": 29,
+                                            "sizes": []
+                                        },
+                                        "icon_padding": {
+                                            "unit": "px",
+                                            "size": 31,
+                                            "sizes": []
+                                        },
+                                        "_element_width_tablet": "initial",
+                                        "_element_width_mobile": "inherit",
+                                        "_element_custom_width_tablet": {
+                                            "unit": "%",
+                                            "size": 44,
+                                            "sizes": []
+                                        },
+                                        "_element_custom_width_mobile": {
+                                            "unit": "%",
+                                            "size": "",
+                                            "sizes": []
+                                        },
+                                        "_flex_align_self_tablet": "center",
+                                        "__globals__": {
+                                            "title_typography_typography": "globals\/typography?id=b226621",
+                                            "description_color": "globals\/colors?id=primary",
+                                            "description_typography_typography": "globals\/typography?id=f4139c7",
+                                            "primary_color": "globals\/colors?id=accent",
+                                            "secondary_color": "globals\/colors?id=7d9e3ae",
+                                            "title_color": "globals\/colors?id=text"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "icon-box",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "41009b1e",
+                                    "settings": {
+                                        "text": "Divider",
+                                        "gap": {
+                                            "unit": "px",
+                                            "size": 17,
+                                            "sizes": []
+                                        },
+                                        "__globals__": {
+                                            "color": "globals\/colors?id=46a3c84"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "divider",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "3a969403",
+                                    "settings": {
+                                        "selected_icon": {
+                                            "value": "far fa-envelope",
+                                            "library": "fa-regular"
+                                        },
+                                        "view": "stacked",
+                                        "shape": "square",
+                                        "title_text": "Email",
+                                        "description_text": "contact@dicor.com",
+                                        "position": "left",
+                                        "position_tablet": "top",
+                                        "content_vertical_alignment": "middle",
+                                        "icon_space": {
+                                            "unit": "px",
+                                            "size": 24,
+                                            "sizes": []
+                                        },
+                                        "title_bottom_space": {
+                                            "unit": "px",
+                                            "size": 0,
+                                            "sizes": []
+                                        },
+                                        "icon_size": {
+                                            "unit": "px",
+                                            "size": 29,
+                                            "sizes": []
+                                        },
+                                        "icon_padding": {
+                                            "unit": "px",
+                                            "size": 31,
+                                            "sizes": []
+                                        },
+                                        "_element_width_tablet": "initial",
+                                        "_element_width_mobile": "inherit",
+                                        "_element_custom_width_tablet": {
+                                            "unit": "%",
+                                            "size": 44,
+                                            "sizes": []
+                                        },
+                                        "_element_custom_width_mobile": {
+                                            "unit": "%",
+                                            "size": "",
+                                            "sizes": []
+                                        },
+                                        "_flex_align_self_tablet": "center",
+                                        "__globals__": {
+                                            "title_typography_typography": "globals\/typography?id=b226621",
+                                            "description_color": "globals\/colors?id=primary",
+                                            "description_typography_typography": "globals\/typography?id=f4139c7",
+                                            "primary_color": "globals\/colors?id=accent",
+                                            "secondary_color": "globals\/colors?id=7d9e3ae",
+                                            "title_color": "globals\/colors?id=text"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "icon-box",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "5d4544c2",
+                    "settings": {
+                        "content_width": "full",
+                        "width": {
+                            "unit": "%",
+                            "size": 49.12,
+                            "sizes": []
+                        },
+                        "width_tablet": {
+                            "unit": "%",
+                            "size": 100,
+                            "sizes": []
+                        },
+                        "width_mobile": {
+                            "unit": "%",
+                            "size": "",
+                            "sizes": []
+                        },
+                        "flex_gap": {
+                            "column": "60",
+                            "row": "60",
+                            "isLinked": true,
+                            "unit": "px",
+                            "size": 60
+                        },
+                        "flex_gap_tablet": {
+                            "column": "40",
+                            "row": "40",
+                            "isLinked": true,
+                            "unit": "px",
+                            "size": 40
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_flex_order": "start",
+                        "_flex_order_tablet": "start",
+                        "animation": "fadeInRight",
+                        "animation_tablet": "fadeInUp"
+                    },
+                    "elements": [
+                        {
+                            "id": "4db3ee91",
+                            "settings": {
+                                "content_width": "full",
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "582d0ea1",
+                                    "settings": {
+                                        "title": "Get In Touch",
+                                        "align_tablet": "center",
+                                        "align_mobile": "center",
+                                        "__globals__": {
+                                            "typography_typography": "globals\/typography?id=e07189a",
+                                            "title_color": "globals\/colors?id=accent"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "294d405",
+                                    "settings": {
+                                        "title": "Contact Us For Expert Concrete Solutions",
+                                        "sub_title": "",
+                                        "title_s": "",
+                                        "sub_title_align": "left",
+                                        "sub_title_align_tablet": "center",
+                                        "sub_title_align_mobile": "center",
+                                        "__globals__": {
+                                            "title_typography_typography": "globals\/typography?id=d552f27",
+                                            "title_solid_color": "globals\/colors?id=primary",
+                                            "sub_title_typography_typography": "globals\/typography?id=daed984",
+                                            "sub_title_solid_color": "globals\/colors?id=text"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "tp-heading-title",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "2e923c40",
+                            "settings": {
+                                "form_title": "New Plus Form",
+                                "tabs": [
+                                    {
+                                        "field_label": "Full Name",
+                                        "place_holder": "Enter your name",
+                                        "column_width": {
+                                            "unit": "%",
+                                            "size": 100,
+                                            "sizes": []
+                                        },
+                                        "field_id": "first_name",
+                                        "field_shortcode": "[value_id=\"first_name\"]",
+                                        "_id": "df83e50"
+                                    },
+                                    {
+                                        "field_label": "Email Address",
+                                        "place_holder": "Enter your email",
+                                        "form_fields": "email",
+                                        "column_width": {
+                                            "unit": "%",
+                                            "size": 100,
+                                            "sizes": []
+                                        },
+                                        "required": "yes",
+                                        "field_id": "email",
+                                        "field_shortcode": "[value_id=\"email\"]",
+                                        "_id": "0166af0"
+                                    },
+                                    {
+                                        "field_label": "Message",
+                                        "place_holder": "Type your message here",
+                                        "form_fields": "textarea",
+                                        "field_id": "message",
+                                        "field_shortcode": "[value_id=\"message\"]",
+                                        "_id": "a38b177"
+                                    }
+                                ],
+                                "button_submit": "Send Message",
+                                "button_column_width": {
+                                    "unit": "%",
+                                    "size": 34,
+                                    "sizes": []
+                                },
+                                "button_column_width_tablet": {
+                                    "unit": "%",
+                                    "size": 100,
+                                    "sizes": []
+                                },
+                                "button_column_width_mobile": {
+                                    "unit": "%",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "email_subject": "New Form Submission",
+                                "email_heading": "New Form Submission",
+                                "email_message": "[all-values]",
+                                "success_message": "Form Submitted Successfully",
+                                "required_fields": "This field is required.",
+                                "invalid_form": "Invalid form! Please check it again.",
+                                "form_error": "There was an error in submitting the form.",
+                                "server_error": "A server error occurred.",
+                                "form_row_gap": {
+                                    "unit": "px",
+                                    "size": 20,
+                                    "sizes": []
+                                },
+                                "form_label_spacing": {
+                                    "unit": "px",
+                                    "size": 14,
+                                    "sizes": []
+                                },
+                                "form_field_border_normal_border": "none",
+                                "form_field_border_radius_normal": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "form_field_border_hover_border": "none",
+                                "form_field_border_active_border": "none",
+                                "form_button_position": "left",
+                                "form_button_border_border": "none",
+                                "__globals__": {
+                                    "form_label_typography_typography": "globals\/typography?id=b226621",
+                                    "form_text_color": "globals\/colors?id=primary",
+                                    "form_text_field_typography_typography": "globals\/typography?id=75c00ae",
+                                    "form_placeholder_text_color": "globals\/colors?id=text",
+                                    "form_field_bg_color_normal": "globals\/colors?id=1e7600b",
+                                    "form_placeholder_text_color_hover": "globals\/colors?id=text",
+                                    "form_field_bg_clr_hover": "globals\/colors?id=1e7600b",
+                                    "form_placeholder_text_color_active": "globals\/colors?id=text",
+                                    "form_field_bg_clr_active": "globals\/colors?id=1e7600b",
+                                    "form_button_typography_typography": "globals\/typography?id=b226621",
+                                    "form_button_background_color": "globals\/colors?id=accent",
+                                    "form_button_text_color": "globals\/colors?id=7d9e3ae",
+                                    "form_button_hover_background_color": "globals\/colors?id=primary",
+                                    "form_button_hover_text_color": "globals\/colors?id=7d9e3ae"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "tp-plus-form",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "45bfed4a",
+            "settings": {
+                "flex_direction": "column",
+                "content_width": "full",
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "1e170f19",
+                    "settings": {
+                        "youtube_url": "https:\/\/www.youtube.com\/watch?v=XHOmBV4js_E",
+                        "vimeo_url": "https:\/\/vimeo.com\/235215203",
+                        "dailymotion_url": "https:\/\/www.dailymotion.com\/video\/x6tqhqb",
+                        "videopress_url": "https:\/\/videopress.com\/v\/ZCAOzTNk",
+                        "show_image_overlay": "yes",
+                        "image_overlay": {
+                            "url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-4.jpg",
+                            "id": 25,
+                            "size": "",
+                            "alt": "",
+                            "source": "library"
+                        },
+                        "play_icon": {
+                            "value": "fas fa-play-circle",
+                            "library": "fa-solid"
+                        },
+                        "play_icon_size_mobile": {
+                            "unit": "px",
+                            "size": 71,
+                            "sizes": []
+                        },
+                        "__globals__": {
+                            "play_icon_color": "globals\/colors?id=accent"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "video",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "749c8a51",
+            "settings": {
+                "flex_direction": "row",
+                "flex_direction_tablet": "column",
+                "flex_justify_content": "space-between",
+                "flex_gap": {
+                    "column": "50",
+                    "row": "50",
+                    "isLinked": true,
+                    "unit": "px",
+                    "size": 50
+                },
+                "background_background": "classic",
+                "padding": {
+                    "unit": "px",
+                    "top": "100",
+                    "right": "0",
+                    "bottom": "100",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "40",
+                    "right": "40",
+                    "bottom": "40",
+                    "left": "40",
+                    "isLinked": true
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "40",
+                    "right": "20",
+                    "bottom": "40",
+                    "left": "20",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_color": "globals\/colors?id=3888897"
+                }
+            },
+            "elements": [
+                {
+                    "id": "1a088590",
+                    "settings": {
+                        "content_width": "full",
+                        "width": {
+                            "unit": "%",
+                            "size": 42.1,
+                            "sizes": []
+                        },
+                        "width_tablet": {
+                            "unit": "%",
+                            "size": 100,
+                            "sizes": []
+                        },
+                        "width_mobile": {
+                            "unit": "%",
+                            "size": "",
+                            "sizes": []
+                        },
+                        "flex_gap": {
+                            "column": "30",
+                            "row": "30",
+                            "isLinked": true,
+                            "unit": "px",
+                            "size": 30
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "animation": "fadeInLeft",
+                        "animation_tablet": "fadeInUp"
+                    },
+                    "elements": [
+                        {
+                            "id": "67d3b5f4",
+                            "settings": {
+                                "image": {
+                                    "url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-28.jpg",
+                                    "id": 237,
+                                    "size": "",
+                                    "alt": "",
+                                    "source": "library"
+                                },
+                                "width": {
+                                    "unit": "%",
+                                    "size": 100,
+                                    "sizes": []
+                                },
+                                "_element_width": "inherit"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "image",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "61d8d18a",
+                            "settings": {
+                                "image": {
+                                    "url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/Shape.png",
+                                    "id": 76,
+                                    "size": "",
+                                    "alt": "",
+                                    "source": "library"
+                                },
+                                "_position": "absolute",
+                                "_offset_orientation_h": "end"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "image",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "68d3f2d5",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "column": "24",
+                                    "row": "24",
+                                    "isLinked": true,
+                                    "unit": "px",
+                                    "size": 24
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "7f83cfcd",
+                                    "settings": {
+                                        "title": "Still Have Questions?",
+                                        "sub_title": "Nec egestas gravida habitasse non. Quam consequat aliquam tincidunt eleifend est cursus lorem maecenas senectus.",
+                                        "title_s": "",
+                                        "sub_title_align": "left",
+                                        "sub_title_align_mobile": "center",
+                                        "__globals__": {
+                                            "title_typography_typography": "globals\/typography?id=f3d7c1b",
+                                            "title_solid_color": "globals\/colors?id=primary",
+                                            "sub_title_typography_typography": "globals\/typography?id=daed984",
+                                            "sub_title_solid_color": "globals\/colors?id=text"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "tp-heading-title",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "e5a3496",
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_direction": "row",
+                                        "flex_direction_mobile": "column",
+                                        "flex_align_items": "center",
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        }
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "4dbaa247",
+                                            "settings": {
+                                                "button_style": "style-10",
+                                                "button_text": "Contact Our Expert",
+                                                "button_24_text": "Click Here",
+                                                "button_hover_text": "Click Here",
+                                                "button_icon": "",
+                                                "button_padding": {
+                                                    "unit": "px",
+                                                    "top": "20",
+                                                    "right": "30",
+                                                    "bottom": "20",
+                                                    "left": "30",
+                                                    "isLinked": false
+                                                },
+                                                "button_background_background": "classic",
+                                                "button_border_style": "none",
+                                                "button_hover_background_background": "classic",
+                                                "hover_button_border_style": "none",
+                                                "full_width_btn": "yes",
+                                                "_element_width_mobile": "inherit",
+                                                "__globals__": {
+                                                    "button_typography_typography": "globals\/typography?id=b226621",
+                                                    "btn_text_color": "globals\/colors?id=7d9e3ae",
+                                                    "button_background_color": "globals\/colors?id=accent",
+                                                    "btn_text_hover_color": "globals\/colors?id=7d9e3ae",
+                                                    "button_hover_background_color": "globals\/colors?id=primary"
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "tp-button",
+                                            "elType": "widget"
+                                        },
+                                        {
+                                            "id": "492765ae",
+                                            "settings": {
+                                                "content_width": "full",
+                                                "width": {
+                                                    "unit": "%",
+                                                    "size": 50,
+                                                    "sizes": []
+                                                },
+                                                "flex_direction": "row",
+                                                "flex_justify_content_mobile": "center",
+                                                "flex_align_items": "center",
+                                                "flex_gap": {
+                                                    "column": "0",
+                                                    "row": "0",
+                                                    "isLinked": true,
+                                                    "unit": "px",
+                                                    "size": 0
+                                                },
+                                                "padding": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                }
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "2215cf14",
+                                                    "settings": {
+                                                        "image": {
+                                                            "url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-9.jpg",
+                                                            "id": 35,
+                                                            "size": "",
+                                                            "alt": "",
+                                                            "source": "library"
+                                                        },
+                                                        "image_border_border": "solid",
+                                                        "image_border_width": {
+                                                            "unit": "px",
+                                                            "top": "1",
+                                                            "right": "1",
+                                                            "bottom": "1",
+                                                            "left": "1",
+                                                            "isLinked": true
+                                                        },
+                                                        "image_border_radius": {
+                                                            "unit": "px",
+                                                            "top": "99",
+                                                            "right": "99",
+                                                            "bottom": "99",
+                                                            "left": "99",
+                                                            "isLinked": true
+                                                        },
+                                                        "__globals__": {
+                                                            "image_border_color": "globals\/colors?id=8115f97"
+                                                        }
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "image",
+                                                    "elType": "widget"
+                                                },
+                                                {
+                                                    "id": "44179464",
+                                                    "settings": {
+                                                        "image": {
+                                                            "url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-9-1.jpg",
+                                                            "id": 30,
+                                                            "size": "",
+                                                            "alt": "",
+                                                            "source": "library"
+                                                        },
+                                                        "image_border_border": "solid",
+                                                        "image_border_width": {
+                                                            "unit": "px",
+                                                            "top": "1",
+                                                            "right": "1",
+                                                            "bottom": "1",
+                                                            "left": "1",
+                                                            "isLinked": true
+                                                        },
+                                                        "image_border_radius": {
+                                                            "unit": "px",
+                                                            "top": "99",
+                                                            "right": "99",
+                                                            "bottom": "99",
+                                                            "left": "99",
+                                                            "isLinked": true
+                                                        },
+                                                        "_margin": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "-17",
+                                                            "isLinked": false
+                                                        },
+                                                        "__globals__": {
+                                                            "image_border_color": "globals\/colors?id=8115f97"
+                                                        }
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "image",
+                                                    "elType": "widget"
+                                                },
+                                                {
+                                                    "id": "359a6a5e",
+                                                    "settings": {
+                                                        "image": {
+                                                            "url": "https:\/\/dicor.tokotema.xyz\/wp-content\/uploads\/2025\/02\/image-9-2.jpg",
+                                                            "id": 31,
+                                                            "size": "",
+                                                            "alt": "",
+                                                            "source": "library"
+                                                        },
+                                                        "image_border_border": "solid",
+                                                        "image_border_width": {
+                                                            "unit": "px",
+                                                            "top": "1",
+                                                            "right": "1",
+                                                            "bottom": "1",
+                                                            "left": "1",
+                                                            "isLinked": true
+                                                        },
+                                                        "image_border_radius": {
+                                                            "unit": "px",
+                                                            "top": "99",
+                                                            "right": "99",
+                                                            "bottom": "99",
+                                                            "left": "99",
+                                                            "isLinked": true
+                                                        },
+                                                        "_margin": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "-17",
+                                                            "isLinked": false
+                                                        },
+                                                        "__globals__": {
+                                                            "image_border_color": "globals\/colors?id=8115f97"
+                                                        }
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "image",
+                                                    "elType": "widget"
+                                                }
+                                            ],
+                                            "isInner": true,
+                                            "elType": "container"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "container"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "6f23f312",
+                    "settings": {
+                        "content_width": "full",
+                        "width": {
+                            "unit": "%",
+                            "size": 49.12,
+                            "sizes": []
+                        },
+                        "width_tablet": {
+                            "unit": "%",
+                            "size": 100,
+                            "sizes": []
+                        },
+                        "width_mobile": {
+                            "unit": "%",
+                            "size": "",
+                            "sizes": []
+                        },
+                        "flex_gap": {
+                            "column": "60",
+                            "row": "60",
+                            "isLinked": true,
+                            "unit": "px",
+                            "size": 60
+                        },
+                        "flex_gap_tablet": {
+                            "column": "40",
+                            "row": "40",
+                            "isLinked": true,
+                            "unit": "px",
+                            "size": 40
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_flex_order": "end",
+                        "_flex_order_tablet": "start",
+                        "animation": "fadeInRight",
+                        "animation_tablet": "fadeInUp"
+                    },
+                    "elements": [
+                        {
+                            "id": "275f75b0",
+                            "settings": {
+                                "content_width": "full",
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "799e11fb",
+                                    "settings": {
+                                        "title": "Questions & Answers",
+                                        "align_tablet": "center",
+                                        "align_mobile": "center",
+                                        "__globals__": {
+                                            "typography_typography": "globals\/typography?id=e07189a",
+                                            "title_color": "globals\/colors?id=accent"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "40672082",
+                                    "settings": {
+                                        "title": "Frequently Asked Questions",
+                                        "sub_title": "",
+                                        "title_s": "",
+                                        "sub_title_align": "left",
+                                        "sub_title_align_tablet": "center",
+                                        "sub_title_align_mobile": "center",
+                                        "__globals__": {
+                                            "title_typography_typography": "globals\/typography?id=d552f27",
+                                            "title_solid_color": "globals\/colors?id=primary",
+                                            "sub_title_typography_typography": "globals\/typography?id=daed984",
+                                            "sub_title_solid_color": "globals\/colors?id=text"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "tp-heading-title",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "71beafac",
+                                    "settings": {
+                                        "tabs": [
+                                            {
+                                                "tab_title": "What services do you offer?",
+                                                "tab_content": "<p>Nec egestas gravida habitasse non. Quam consequat aliquam tincidunt eleifend est cursus lorem maecenas senectus. Nisi massa blandit nisl tortor placerat. Aliquam lorem suspendisse.<\/p>",
+                                                "_id": "02496a9"
+                                            },
+                                            {
+                                                "tab_title": "How long does concrete take to dry?",
+                                                "tab_content": "<p>Nec egestas gravida habitasse non. Quam consequat aliquam tincidunt eleifend est cursus lorem maecenas senectus. Nisi massa blandit nisl tortor placerat. Aliquam lorem suspendisse.<\/p>",
+                                                "_id": "384a83d"
+                                            },
+                                            {
+                                                "tab_title": "What is the average cost of a concrete project?",
+                                                "tab_content": "<p>Nec egestas gravida habitasse non. Quam consequat aliquam tincidunt eleifend est cursus lorem maecenas senectus. Nisi massa blandit nisl tortor placerat. Aliquam lorem suspendisse.<\/p>",
+                                                "_id": "bebd76a"
+                                            },
+                                            {
+                                                "tab_title": "Can you repair cracked concrete?",
+                                                "tab_content": "<p>Nec egestas gravida habitasse non. Quam consequat aliquam tincidunt eleifend est cursus lorem maecenas senectus. Nisi massa blandit nisl tortor placerat. Aliquam lorem suspendisse.<\/p>",
+                                                "_id": "cb47529"
+                                            }
+                                        ],
+                                        "icon_fontawesome_active": "fa fa-times",
+                                        "icon_align": "right",
+                                        "toggle_icon_size": {
+                                            "unit": "px",
+                                            "size": 14,
+                                            "sizes": []
+                                        },
+                                        "title_accordion_padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "10",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "title_box_border": "yes",
+                                        "title_box_border_width": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "1",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "accordion_space": {
+                                            "unit": "px",
+                                            "size": 16,
+                                            "sizes": []
+                                        },
+                                        "content_accordion_margin": {
+                                            "unit": "px",
+                                            "top": "10",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "content_accordion_padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "__globals__": {
+                                            "icon_color": "globals\/colors?id=accent",
+                                            "icon_active_color": "globals\/colors?id=primary",
+                                            "title_typography_typography": "globals\/typography?id=4a75494",
+                                            "title_color": "globals\/colors?id=text",
+                                            "title_active_color": "globals\/colors?id=primary",
+                                            "desc_typography_typography": "globals\/typography?id=daed984",
+                                            "desc_color": "globals\/colors?id=text",
+                                            "title_box_border_color": "globals\/colors?id=46a3c84"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "tp-accordion",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        }
+    ]
+}
